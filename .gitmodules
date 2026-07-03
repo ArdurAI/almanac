@@ -1,0 +1,30 @@
+[submodule "repos/agent-memory-almanac"]
+	path = repos/agent-memory-almanac
+	url = https://github.com/ArdurAI/agent-memory-almanac.git
+[submodule "repos/ai-code-editor-almanac"]
+	path = repos/ai-code-editor-almanac
+	url = https://github.com/ArdurAI/ai-code-editor-almanac.git
+[submodule "repos/ai-vector-database-almanac"]
+	path = repos/ai-vector-database-almanac
+	url = https://github.com/ArdurAI/ai-vector-database-almanac.git
+[submodule "repos/ai-model-serving-almanac"]
+	path = repos/ai-model-serving-almanac
+	url = https://github.com/ArdurAI/ai-model-serving-almanac.git
+[submodule "repos/ai-security-almanac"]
+	path = repos/ai-security-almanac
+	url = https://github.com/ArdurAI/ai-security-almanac.git
+[submodule "repos/ai-llmops-almanac"]
+	path = repos/ai-llmops-almanac
+	url = https://github.com/ArdurAI/ai-llmops-almanac.git
+[submodule "repos/ai-infrastructure-almanac"]
+	path = repos/ai-infrastructure-almanac
+	url = https://github.com/ArdurAI/ai-infrastructure-almanac.git
+[submodule "repos/ai-observability-almanac"]
+	path = repos/ai-observability-almanac
+	url = https://github.com/ArdurAI/ai-observability-almanac.git
+[submodule "repos/ai-agent-framework-almanac"]
+	path = repos/ai-agent-framework-almanac
+	url = https://github.com/ArdurAI/ai-agent-framework-almanac.git
+[submodule "repos/ai-protocol-almanac"]
+	path = repos/ai-protocol-almanac
+	url = https://github.com/ArdurAI/ai-protocol-almanac.git
